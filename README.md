@@ -1,6 +1,6 @@
 # NovelPress
 
-在线地址：https://moranamaze.github.io/NovelPress/
+使用方式：https://moranamaze.github.io/NovelPress/
 
 把 txt / epub / html 排成能拿去印刷的 PDF。纯网页，打开即可使用，文件不上传到云端。
 
