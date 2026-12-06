@@ -1,0 +1,24 @@
+# 白名单：只允许项目文件进 Git
+/*
+!index.html
+!README.md
+!assets/
+!css/
+!js/
+!.gitignore
+
+# assets 里排除废弃的 OTF 备份
+assets/fonts/_otf_backup/
+
+# 本地版本历史、旧快照，不上传
+History/
+github/
+
+# 系统 / 临时文件
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+deepseek_text_*
+files
+files_*
